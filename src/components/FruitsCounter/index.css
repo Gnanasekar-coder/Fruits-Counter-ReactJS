@@ -1,0 +1,64 @@
+/* Write your CSS here */
+.container {
+  font-family: 'roboto';
+  background-color: #ffd569;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+}
+
+.fruit-container {
+  border-radius: 20px;
+  margin-top: 30px;
+  height: 80vh;
+  width: 80vw;
+  margin-bottom: 30px;
+  margin-left: 30px;
+  margin-right: 30px;
+  background-color: #ffffff;
+  background-size: cover;
+}
+.count {
+  text-align: center;
+  color: #000000;
+  font-size: 50px;
+  margin-top: 90px;
+}
+
+.fruits-two {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-sizes {
+  height: 400px;
+  width: 300px;
+}
+span {
+  color: #ffd569;
+}
+
+.mango-fruit {
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  justify-content: center;
+  align-items: center;
+}
+.button {
+  background-color: #007bff;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 20px;
+  width: 20vw;
+  margin-top: 20px;
+  cursor: pointer;
+  outline: none;
+}
